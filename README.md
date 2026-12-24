@@ -5,14 +5,15 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/sanzgrapher/filament-draggable-modal.svg?style=flat-square)](https://packagist.org/packages/sanzgrapher/filament-draggable-modal)
 [![Total Downloads](https://img.shields.io/packagist/dt/sanzgrapher/filament-draggable-modal.svg?style=flat-square)](https://packagist.org/packages/sanzgrapher/filament-draggable-modal)
 
-A simple yet powerful Filament v5 plugin to make all your modals draggable. Improve your users' flow by allowing them to move modals out of the way to see the content underneath.
+A simple yet powerful Filament v4 and v5 plugin to make all your modals draggable. Improve your users' flow by allowing them to move modals out of the way to see the content underneath.
 
 ## Features
 
 - **Zero Configuration**: Just register the plugin and it works.
-- **Filament v5 Ready**: Designed specifically for the latest Filament version.
+- **Filament v4 and v5**: Works with both versions, including SPA mode.
 - **Smooth Dragging**: Uses fixed positioning and handles CSS transforms to prevent jumping.
 - **Smart Handle Detection**: Draggable by the modal header, but buttons and inputs remain clickable.
+- **Slide-overs Untouched**: Slide-over panels stay in place and keep their animation.
 
 ## Installation
 

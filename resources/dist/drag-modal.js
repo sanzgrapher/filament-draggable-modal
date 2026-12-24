@@ -1,5 +1,5 @@
 /**
- * Filament v5 Draggable Modal
+ * Filament Draggable Modal
  */
 (function () {
     'use strict';
